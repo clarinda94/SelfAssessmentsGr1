@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade 1 Assessment Rubrics</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            margin: 20px;
+            background-color: #f0f8ff;
+        }
+        .rubric {
+            background-color: white;
+            border: 3px solid #4CAF50;
+            border-radius: 15px;
+            margin: 30px 0;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            page-break-after: always;
+        }
+        .rubric h2 {
+            color: #2E7D32;
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #81C784;
+            padding-bottom: 10px;
+        }
+        .name-section {
+            background-color: #E8F5E8;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .criteria {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #F5F5F5;
+            border-radius: 10px;
+            border-left: 5px solid #FF9800;
+        }
+        .criteria h3 {
+            color: #E65100;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        .rating-row {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 8px;
+            background-color: white;
+        }
+        .emoji-face {
+            font-size: 40px;
+            margin-right: 15px;
+            border: 2px solid #ddd;
+            border-radius: 50%;
+            padding: 5px;
+            background-color: white;
+            min-width: 60px;
+            text-align: center;
+        }
+        .rating-text {
+            flex-grow: 1;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .checkbox {
+            width: 25px;
+            height: 25px;
+            border: 3px solid #4CAF50;
+            border-radius: 5px;
+            margin-left: 15px;
+        }
+        .writing-lines {
+            border-bottom: 2px dotted #999;
+            height: 30px;
+            margin: 10px 0;
+            width: 100%;
+        }
+        .comment-section {
+            background-color: #FFF3E0;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        .comment-section h4 {
+            color: #E65100;
+            margin-bottom: 10px;
+        }
+        .great {
+            background-color: #E8F5E8;
+            border-color: #4CAF50;
+        }
+        .good {
+            background-color: #FFF8E1;
+            border-color: #FFC107;
+        }
+        .needs-help {
+            background-color: #FFEBEE;
+            border-color: #F44336;
+        }
+        @media print {
+            .rubric {
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Rubric 1: Writing Sentences -->
+<div class="rubric">
+    <h2>✏️ My Writing Sentences Rubric ✏️</h2>
+    
+    <div class="name-section">
+        My Name: <div class="writing-lines"></div>
+        Date: <div class="writing-lines"></div>
+    </div>
+
+    <div class="criteria">
+        <h3>📝 I can write sentences</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">😀</div>
+            <div class="rating-text">I wrote great sentences with capital letters and periods!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">🙂</div>
+            <div class="rating-text">I wrote sentences and remembered some capital letters and periods.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😐</div>
+            <div class="rating-text">I need help with capital letters and periods.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="criteria">
+        <h3>🔤 My words make sense</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">😄</div>
+            <div class="rating-text">My sentences are easy to read and understand!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">😊</div>
+            <div class="rating-text">Most of my sentences make sense.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">🤔</div>
+            <div class="rating-text">I need help making my sentences clearer.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="comment-section">
+        <h4>💭 What I think about my writing:</h4>
+        <div class="writing-lines"></div>
+        <div class="writing-lines"></div>
+        
+        <h4>⭐ What my friend thinks about my writing:</h4>
+        <div class="writing-lines"></div>
+        <div class="writing-lines"></div>
+    </div>
+</div>
+
+<!-- Rubric 2: ATL Skill I am a Thinker -->
+<div class="rubric">
+    <h2>🧠 I am a Thinker! 🧠</h2>
+    
+    <div class="name-section">
+        My Name: <div class="writing-lines"></div>
+        Date: <div class="writing-lines"></div>
+    </div>
+
+    <div class="criteria">
+        <h3>🤔 I ask good questions</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">🤩</div>
+            <div class="rating-text">I ask lots of "why" and "how" questions!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">😊</div>
+            <div class="rating-text">I sometimes ask questions about what I'm learning.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😕</div>
+            <div class="rating-text">I need help thinking of questions to ask.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="criteria">
+        <h3>💡 I try different ways to solve problems</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">🌟</div>
+            <div class="rating-text">When something is hard, I try different ways!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">😌</div>
+            <div class="rating-text">I sometimes try a different way when I'm stuck.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😞</div>
+            <div class="rating-text">I give up when things are hard.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="criteria">
+        <h3>👂 I listen to other people's ideas</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">😇</div>
+            <div class="rating-text">I love hearing what my friends think!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">🙂</div>
+            <div class="rating-text">I usually listen to other people's ideas.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😬</div>
+            <div class="rating-text">I need to listen better to my friends.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="comment-section">
+        <h4>💭 How I am a good thinker:</h4>
+        <div class="writing-lines"></div>
+        <div class="writing-lines"></div>
+        
+        <h4>👫 How my friend is a good thinker:</h4>
+        <div class="writing-lines"></div>
+        <div class="writing-lines"></div>
+    </div>
+</div>
+
+<!-- Rubric 3: Math Adding Numbers up to Ten -->
+<div class="rubric">
+    <h2>➕ Adding Numbers up to 10 ➕</h2>
+    
+    <div class="name-section">
+        My Name: <div class="writing-lines"></div>
+        Date: <div class="writing-lines"></div>
+    </div>
+
+    <div class="criteria">
+        <h3>🔢 I can add numbers</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">🤗</div>
+            <div class="rating-text">I can add numbers quickly without counting!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">😊</div>
+            <div class="rating-text">I can add numbers by counting on my fingers.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😟</div>
+            <div class="rating-text">I need help to add numbers.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="criteria">
+        <h3>🎯 My answers are correct</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">🏆</div>
+            <div class="rating-text">I get the right answer most of the time!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">👍</div>
+            <div class="rating-text">I get some answers right.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😓</div>
+            <div class="rating-text">I need more practice to get the right answers.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="criteria">
+        <h3>🧮 I can show my work</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">⭐</div>
+            <div class="rating-text">I can draw pictures or use objects to show adding!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">😄</div>
+            <div class="rating-text">I sometimes show how I got my answer.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">🤨</div>
+            <div class="rating-text">I need help showing how I add numbers.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="comment-section">
+        <h4>💭 What I like about math:</h4>
+        <div class="writing-lines"></div>
+        <div class="writing-lines"></div>
+        
+        <h4>🤝 How my friend did with adding:</h4>
+        <div class="writing-lines"></div>
+        <div class="writing-lines"></div>
+    </div>
+</div>
+
+<!-- Rubric 4: Self Management Skills -->
+<div class="rubric">
+    <h2>🌟 Can I Organize Myself? 🌟</h2>
+    
+    <div class="name-section">
+        My Name: <div class="writing-lines"></div>
+        Date: <div class="writing-lines"></div>
+    </div>
+
+    <div class="criteria">
+        <h3>🎒 I keep my things organized</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">😎</div>
+            <div class="rating-text">My desk and backpack are always tidy!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">🙂</div>
+            <div class="rating-text">I usually keep my things in the right place.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😅</div>
+            <div class="rating-text">I need help keeping my things organized.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="criteria">
+        <h3>⏰ I manage my time well</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">⏰</div>
+            <div class="rating-text">I finish my work on time!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">😊</div>
+            <div class="rating-text">I usually finish my work in time.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😰</div>
+            <div class="rating-text">I need help finishing my work on time.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="criteria">
+        <h3>✋ I ask for help when I need it</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">🙋</div>
+            <div class="rating-text">I raise my hand when I need help!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">😌</div>
+            <div class="rating-text">I sometimes ask for help when I'm stuck.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😔</div>
+            <div class="rating-text">I'm shy about asking for help.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="criteria">
+        <h3>📋 I follow directions</h3>
+        
+        <div class="rating-row great">
+            <div class="emoji-face">👂</div>
+            <div class="rating-text">I listen carefully and follow all the steps!</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row good">
+            <div class="emoji-face">🤔</div>
+            <div class="rating-text">I follow most directions.</div>
+            <div class="checkbox"></div>
+        </div>
+        
+        <div class="rating-row needs-help">
+            <div class="emoji-face">😵</div>
+            <div class="rating-text">I need help remembering all the directions.</div>
+            <div class="checkbox"></div>
+        </div>
+    </div>
+
+    <div class="comment-section">
+        <h4>💭 How I can be more organized:</h4>
+        <div class="writing-lines"></div>
+        <div class="writing-lines"></div>
+        
+        <h4>👫 Something nice about my friend's organization:</h4>
+        <div class="writing-lines"></div>
+        <div class="writing-lines"></div>
+    </div>
+</div>
+
+</body>
+</html>
